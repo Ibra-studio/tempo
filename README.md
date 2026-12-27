@@ -2,6 +2,8 @@
 
 Un minuteur de concentration pour Windows, à côté de l'horloge. Le paysage montre le temps qui passe, et change selon ta tâche.
 
+![Tempo dans trois paysages : le col de l'Atlas, la médina et le fleuve](images/apercu.png)
+
 ## Installer
 1. Télécharge [Tempo 1.2.0](https://github.com/Ibra-studio/tempo/raw/main/versions/Tempo-1.2.0.exe).
 2. Ouvre-le. Windows peut afficher « Windows a protégé votre ordinateur », car Tempo n'est pas encore connu de Microsoft : clique sur « Informations complémentaires », puis « Exécuter quand même ».
