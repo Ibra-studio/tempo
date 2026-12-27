@@ -1,0 +1,11 @@
+{
+  "version": "1.3.0-beta.2",
+  "notes": "Choisis tes sons de fin de session et de fin de pause : kora, piano, bol chantant, kalimba…\nLe panneau est moins grand sur les petits écrans.\nL'icône se voit aussi sur une barre des tâches claire.",
+  "pub_date": "2026-12-27T14:22:34Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakQ0R3F4TnptQ2dKZlhqS1RaUGdmMnhxWTVIbmlKVlRyeThYRWdvM0hQVHAvWlRiRmhERGk5dFdiRG84YnNCN3hZSjBjcUV2NDJrdi9Va05OVXprQUtEWllYM3h0emdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgxMzI4CWZpbGU6VGVtcG8tMS4zLjAtYmV0YS4yLmV4ZQpOWlZtVE4yNG9XRE0zS3VHNnRLOGl6SE5xMldKTGtRUFNBZkdKYW9VWUR3Uk0xL0xvaFB5MEdENUw4RUtlMkFqaThyVGlManZrNmtLN3l1N0ZQUGNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Ibra-studio/tempo/main/versions/Tempo-1.3.0-beta.2.exe"
+    }
+  }
+}
