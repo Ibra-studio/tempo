@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "notes": "Cinq nouveaux paysages, choisis selon le tag de ta tâche.\nChacun a son écran de pause et sa mini-fenêtre.\nLes mises à jour se font maintenant en un clic.",
-  "pub_date": "2026-12-27T02:45:19Z",
+  "version": "1.1.1",
+  "notes": "Changer un raccourci est plus simple : Tempo te dit quand une combinaison ne convient pas ou qu'une autre app l'utilise, et t'en propose une libre.",
+  "pub_date": "2026-12-27T11:40:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakQ0R3F4TnptQ29ha0NoWFlmN3FPQmNyNnpBeC9qUWhQRGhhekJlTHNXMkJRZmE1ZFRSdnJBV05lWWk4T1pHVlgrajZUMXVJQjllaWk0UmhwQUZBcytCWmFhNXZaVHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzM5NDk5CWZpbGU6VGVtcG8tMS4xLjAuZXhlCmxtQmIzbUN6NzZaN21nZGNsUzJVWVdZRkZHTnJvMk1PdU9DZHJzaExTL09wc3lGcTVMRE9zSENWZ0hNUkpmeEg5YjlKTDAybmhTZFpPV05MTXhOTkF3PT0K",
-      "url": "https://raw.githubusercontent.com/Ibra-studio/tempo/main/versions/Tempo-1.1.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakQ0R3F4TnptQ3VLTTk0aVRuU1NXUmtpRkxNWEMvUlJaeDVNSzRiaWFyaGNNa0xOVHM1UFlFa1pYbHNpT0NhY2hzcnlRWUl0NkNRV0c5N0l6NFRZczc1c05CWHZjS3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcxNjExCWZpbGU6VGVtcG8tMS4xLjEuZXhlCmVkbFpOZjBWck5XZ1BIaG9GeThhdWkxRm5MUFY3UlpYcWFrQi9uejZqRnloT2E0SjlwWUxsTjA2bFQ4bVRmRkNNTUlOSDU0ZFI2Q0dOYWZ3VlZ6VENBPT0K",
+      "url": "https://raw.githubusercontent.com/Ibra-studio/tempo/main/versions/Tempo-1.1.1.exe"
     }
   }
 }
