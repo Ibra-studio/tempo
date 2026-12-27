@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Tempo envoie maintenant des statistiques anonymes pour repérer les problèmes : ouvertures, erreurs, nombre de sessions. Jamais tes tâches.\nTu peux les couper dans Réglages, À propos.",
-  "pub_date": "2026-12-27T11:57:33Z",
+  "version": "1.3.0",
+  "notes": "Tempo passe en plein écran : double-clique sur la mini-fenêtre.\nChoisis tes sons : kora, piano, bol chantant, gouttes d'eau…\nLe panneau et l'icône s'adaptent à ton écran.",
+  "pub_date": "2026-12-27T14:33:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakQ0R3F4TnptQ3RTNEMzNUd2VG44Um9kY1VBOWgwUDlHK2U3OGxtWlBFazRZaHdyQTBlQ3JzeUxVY1BWeEtWNmJHb1Z6b0JOaHpHZEZGNFZURWg4ZWF3eHpEWlVGTFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcyNjM2CWZpbGU6VGVtcG8tMS4yLjAuZXhlCkdqWnVtWG8xS2RqUWlzMkI3Uys4SEJPUmF0U1Z5UmdscEVoQWJ0QlpKbzAzeUpCSHB5SzQ0NEI2cVl0clhNeXJkYUFzMHI5Y1kyYzVNMFo0R004QkJRPT0K",
-      "url": "https://raw.githubusercontent.com/Ibra-studio/tempo/main/versions/Tempo-1.2.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakQ0R3F4TnptQ29QQnB2OUVXeEZ4QUJ5U0NESEFyR2JVZ1ZsR0FxVWkwaXZIUkEvYnJnZ3Fpa3hLS1VzYXFhQkllNituUzhPVmJ2VURPb1JyUldvM01IYWRjYWN6UkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgxOTg4CWZpbGU6VGVtcG8tMS4zLjAuZXhlClBmOXV3T0FuKzRjK2g0bWNWc1B0WjRwTy9IM3U4TFN6U1RFNlozaFl4Y3l2YldGZkhYZU8yQ0s3Z1ZxZFBoTjliVXpxbWQ0a3lleDNXRWNTUVlneUJnPT0K",
+      "url": "https://raw.githubusercontent.com/Ibra-studio/tempo/main/versions/Tempo-1.3.0.exe"
     }
   }
 }
